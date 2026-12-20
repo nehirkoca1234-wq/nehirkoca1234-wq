@@ -23,17 +23,3 @@ I enjoy working on projects, learning new things, and finding ways to use techno
   <img src="https://skillicons.dev/icons?i=python,java,js,html,css,git,github,vscode&theme=dark" />
 </p>
 
-### github activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" height="150"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&bg_color=00000000" width="95%"/>
-</p>
-
-<p align="center">
-  thanks for visiting!
-</p>
